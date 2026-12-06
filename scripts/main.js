@@ -11,7 +11,7 @@
   // Lista de espera: se envía a Web3Forms. La clave de acceso es pública por
   // diseño; para recibir los correos en otra casilla, se cambia W3F_KEY.
   var W3F_ENDPOINT = 'https://api.web3forms.com/submit';
-  var W3F_KEY = '1eacf71b-14ad-495f-a0cc-39f3472fa544';
+  var W3F_KEY = 'bcbb20a0-864f-476a-8294-29736c8c400c';
   var CONTACT_EMAIL = 'hola@aidaasistente.com';
   // Medición: Analytics y Clarity cargan solo si el visitante acepta el aviso.
   var GA_ID = 'G-GR7W7YFHN5';
