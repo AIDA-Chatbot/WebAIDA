@@ -192,7 +192,7 @@
           trata igual que una pregunta: el servidor no lo guarda.
         </p>
         <p>
-          Si leés un código QR, la cámara la abre el lector de códigos de Google (de Google Play Services): AIDA no ve la imagen, solo recibe lo que dice el código. Si el código, un aviso de estafa o una foto tienen un enlace, AIDA puede mandar ese enlace al servidor para dos cosas. Si está acortado (por ejemplo, bit.ly), el servidor le pregunta a ese servicio adónde lleva, sin abrir la página: el servicio ve el pedido del servidor de AIDA, no tu teléfono. Y el servidor lo revisa en la lista de sitios peligrosos de Google, que recibe solo el enlace. Nada de esto se guarda.
+          Si leés un código QR, la cámara la abre el lector de códigos de Google (de Google Play Services): AIDA no ve la imagen, solo recibe lo que dice el código. Si ese enlace está acortado (por ejemplo, bit.ly), AIDA lo manda al servidor, que le pregunta a ese servicio adónde lleva, sin abrir la página: el servicio ve el pedido del servidor de AIDA, no tu teléfono. No se guarda.
         </p>
         <p>
           Si preguntás dónde estás y diste el permiso de ubicación, esa dirección aproximada viaja dentro de la pregunta, por el mismo camino que cualquier consulta, para que AIDA te la diga. El servidor no la guarda, no entra en las estadísticas ni en el registro técnico, y en el teléfono queda solo en la conversación, que se borra desde Ajustes. El permiso se retira cuando quieras en los ajustes del teléfono; sin él, AIDA te muestra un botón para ver dónde estás en Google Maps. Cuando pedís cómo llegar a un lugar, AIDA abre Google Maps con el destino que dijiste: desde ahí lo maneja Google, con su propia política.
@@ -313,7 +313,6 @@
             </ul>
             Solo usamos empresas que, por contrato, no usan las consultas para entrenar sus modelos. Procesan los datos en los Estados Unidos o, si el servidor se muda, en la región donde esté. Si sumamos una empresa que no está en esta lista, la agregamos acá antes de usarla.
           </li>
-          <li><strong>Google Web Risk</strong> — revisa si un enlace está en la lista de sitios peligrosos de Google. Recibe solo el enlace, sin datos de quién lo pregunta.</li>
           <li><strong>ML Kit de Google</strong> — lee el texto y los códigos QR de las fotos dentro del teléfono: la foto no sale. Le manda a Google datos técnicos de su funcionamiento (modelo del teléfono, versión de la app, tiempos y errores) con un identificador propio que no identifica a la persona.</li>
           <li><strong>Google Firebase Cloud Messaging</strong> — lleva las notificaciones a la app AIDA Familia. Solo transporta un aviso de que hay novedades, sin su contenido: la app lo busca después en el servidor de AIDA.</li>
         </ul>
